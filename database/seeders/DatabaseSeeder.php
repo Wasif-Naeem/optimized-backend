@@ -24,6 +24,6 @@ class DatabaseSeeder extends Seeder
         //     'email' => 'test@example.com',
         // ]);
 
-        User::factory(600)->has(Student::factory()->count(10))->create();
+        User::factory(2000)->has(Student::factory()->count(25))->create();
     }
 }
